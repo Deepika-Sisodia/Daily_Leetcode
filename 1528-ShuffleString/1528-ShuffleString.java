@@ -1,0 +1,11 @@
+// Last updated: 12/28/2026, 3:21:39 PM
+class Solution {
+    public String restoreString(String s, int[] indices) {
+        char[] arr = new char[s.length()];
+        for(int i=0; i<arr.length; i++){
+            arr[indices[i]]=s.charAt(i);
+        }
+        return new String(arr);
+        
+    }
+}
