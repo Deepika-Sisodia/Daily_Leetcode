@@ -1,0 +1,23 @@
+// Last updated: 1/1/2027, 7:53:12 PM
+class Solution {
+    public int countNumbersWithUniqueDigits(int n) {
+        return count(n);
+    }
+
+    public int count(int n){
+        if(n==0){
+            return 1;
+        }
+        int total = 10;
+        int unique = 9;
+        int available = 9;
+
+        for(int i=2; i<=n; i++){
+            unique = unique*available;
+            total = total + unique;
+            available--;
+        }
+
+        return total;
+    }
+}
